@@ -1,0 +1,13 @@
+train: ./dataset/train/images
+val: ./dataset/valid/images
+test: ./dataset/test/images
+
+nc: 3
+names: ['fire', 'other', 'smoke']
+
+# roboflow:
+#   workspace: new2firedataset
+#   project: newfire2
+#   version: 1
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/new2firedataset/newfire2/dataset/1
